@@ -1,0 +1,13 @@
+langchain
+langgraph
+chromadb
+streamlit
+fastapi
+uvicorn
+redis
+python-dotenv
+google-generativeai
+sentence-transformers
+duckduckgo-search
+pypdf
+PyGithub
